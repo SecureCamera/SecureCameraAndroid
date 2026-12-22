@@ -1,0 +1,401 @@
+<resources>
+    <string name="app_name" translatable="false">SnapSafe</string>
+
+    <!-- Delete Photo Dialog -->
+    <string name="delete_photo_title_singular">حذف عکس</string>
+    <string name="delete_photo_title_plural">حذف عکس‌ها</string>
+    <string name="delete_photo_message_singular">آیا مطمئنید که می‌خواهید این عکس را حذف کنید؟</string>
+    <string name="delete_photo_message_plural">آیا مطمئنید که می‌خواهید این %1$d عکس را حذف کنید؟</string>
+    <string name="delete_button">حذف</string>
+    <string name="cancel_button">لغو</string>
+    <string name="info_button">اطلاعات</string>
+    <string name="info_dialog_title">اطلاعات عکس</string>
+    <string name="photo_name_label">نام عکس:</string>
+    <string name="photo_date_label">تاریخ گرفتن:</string>
+    <string name="photo_location_label">موقعیت مکانی:</string>
+    <string name="photo_orientation_label">جهت:</string>
+    <string name="photo_resolution_label">وضوح:</string>
+    <string name="photo_no_data">[بدون داده]</string>
+    <string name="ok_button">باشه</string>
+
+    <!-- Obscure Photo Screen -->
+    <string name="obfuscate_photo_button">مخدوش کردن عکس</string>
+    <string name="obscure_action_button_obfuscate">مخدوش کردن</string>
+    <string name="obscure_action_button_clear">پاک کردن</string>
+    <string name="obscure_action_button_save">ذخیره</string>
+    <string name="obscure_action_button_add_region">افزودن ناحیه</string>
+    <string name="obscure_action_button_finish_region">پایان ناحیه</string>
+    <string name="obscure_action_button_cancel_region">لغو</string>
+    <string name="save_photo_dialog_title">ذخیرهٔ عکس</string>
+    <string name="save_photo_dialog_message">آیا می‌خواهید عکس اصلی را بازنویسی کنید یا یک نسخهٔ جدید ذخیره کنید؟</string>
+    <string name="overwrite_button">بازنویسی</string>
+    <string name="save_copy_button">ذخیرهٔ نسخه</string>
+    <string name="obscure_toast_face_error">تشخیص خودکار چهره ناموفق بود</string>
+    <string name="obscure_toast_save_error">ذخیرهٔ عکس ناموفق بود</string>
+    <string name="obscure_toast_overwrite_success">عکس بازنویسی شد</string>
+    <string name="obscure_toast_copy_success">نسخهٔ عکس ذخیره شد</string>
+    <string name="obscure_toast_faces_found">%1$d چهره پیدا شد</string>
+    <string name="obscure_toast_faces_obscured">%1$d چهره مخدوش شد</string>
+    <string name="obscure_toast_faces_cleared">مخدوش‌سازی‌ها برگردانده شد</string>
+    <string name="discard_changes_dialog_title">دور انداختن تغییرات</string>
+    <string name="discard_changes_dialog_message">شما تغییرات ذخیره‌نشده دارید. آیا مطمئنید که می‌خواهید آن‌ها را دور بیندازید؟
+    </string>
+    <string name="discard_button">دور انداختن</string>
+
+    <!-- View Photo Screen -->
+    <string name="photo_title">عکس</string>
+    <string name="photo_not_found">عکس پیدا نشد</string>
+    <string name="photo_content_description">عکس</string>
+    <string name="photo_content_loading">در حال بارگذاری…</string>
+    <string name="close_photo_content_description">بستن عکس</string>
+    <string name="share_photo_content_description">اشتراک‌گذاری عکس‌ها</string>
+    <string name="delete_photo_content_description">حذف عکس‌ها</string>
+    <string name="photo_content_none_selected">هیچ عکسی انتخاب نشده</string>
+    <string name="media_content_none_selected">هیچ رسانه‌ای انتخاب نشده</string>
+
+    <!-- View Video Screen -->
+    <string name="video_title">ویدیو</string>
+    <string name="video_not_found">ویدیو پیدا نشد</string>
+    <string name="video_content_description">ویدیو</string>
+    <string name="video_content_loading">در حال بارگذاری ویدیو…</string>
+    <string name="video_loading">در حال بارگذاری…</string>
+    <string name="video_load_error">بارگذاری ویدیو ناموفق بود</string>
+    <string name="video_playback_error">خطا در پخش ویدیو</string>
+    <string name="video_encrypting">در حال رمزنگاری ویدیو…</string>
+    <string name="unauthorized">غیرمجاز</string>
+    <string name="mark_as_decoy">علامت‌گذاری به‌عنوان فریب</string>
+    <string name="unmark_as_decoy">برداشتن علامت فریب</string>
+    <string name="decoy_photo_set_menu_item">تنظیم به‌عنوان فریب</string>
+    <string name="decoy_photo_remove_menu_item">حذف فریب</string>
+    <string name="decoy_limit_reached">محدودیت فریب پر شد: %1$d</string>
+    <string name="decoy_added">فریب اضافه شد</string>
+    <string name="decoy_removed">فریب حذف شد</string>
+
+    <!-- Import Photos Screen -->
+    <string name="import_photos_title">وارد کردن عکس‌ها</string>
+    <string name="close_import_photos_content_description">بستن وارد کردن</string>
+    <string name="import_photos_progress_label">در حال وارد کردن عکس‌ها: %1$d / %2$d</string>
+    <string name="import_photos_failed_label">ناموفق: %1$d</string>
+    <string name="import_photos_done_label">وارد کردن کامل شد!</string>
+    <string name="import_photos_done_summary">%1$d موفق، %2$d ناموفق</string>
+    <string name="import_photos_done_button">رفتن به گالری</string>
+    <string name="import_photos_current_photo_description">عکس فعلی که وارد می‌شود</string>
+    <string name="import_chooser_intent_title">انتخاب عکس‌ها برای وارد کردن</string>
+    <string name="import_error_no_photos">خطا: عکسی برای وارد کردن وجود ندارد</string>
+
+    <!-- Notification Permission -->
+    <string name="notification_permission_dialog_title">اجازهٔ اعلان‌ها</string>
+    <string name="notification_permission_dialog_message">SnapSafe برای نمایش پیشرفت هنگام وارد کردن عکس‌ها در پس‌زمینه به مجوز اعلان نیاز دارد.
+    </string>
+    <string name="notification_permission_button">اجازه دادن</string>
+
+    <!-- Import Worker -->
+    <string name="import_worker_notification_title">در حال وارد کردن عکس‌ها</string>
+    <string name="import_worker_notification_content">در حال وارد کردن عکس %1$d از %2$d</string>
+    <string name="import_worker_channel_name">وارد کردن عکس</string>
+    <string name="import_worker_channel_description">پیشرفت وارد کردن عکس را نمایش می‌دهد</string>
+
+    <!-- Session Worker -->
+    <string name="session_worker_notification_title">SnapSafe فعال است</string>
+    <string name="session_worker_notification_content">SnapSafe باز است</string>
+    <string name="session_worker_channel_name">وضعیت نشست</string>
+    <string name="session_worker_channel_description">زمانی که SnapSafe فعال است نمایش می‌دهد</string>
+    <string name="session_worker_notification_close">بستن</string>
+
+    <!-- Video Encryption Service -->
+    <string name="encryption_channel_name">رمزنگاری ویدیو</string>
+    <string name="encryption_channel_description">پیشرفت رمزنگاری ویدیو را نمایش می‌دهد</string>
+    <string name="encryption_notification_title">در حال رمزنگاری ویدیو</string>
+    <string name="encryption_notification_title_plural">در حال رمزنگاری ویدیوها</string>
+    <string name="encryption_notification_preparing">در حال آماده‌سازی…</string>
+    <string name="encryption_notification_progress">در حال رمزنگاری: %1$d%%</string>
+    <string name="encryption_notification_queue">%1$d از %2$d - %3$d%%</string>
+    <string name="encryption_error_title">رمزنگاری ناموفق بود</string>
+    <string name="encryption_cancelled_title">رمزنگاری لغو شد</string>
+    <string name="encryption_action_cancel">لغو</string>
+    <string name="encryption_action_cancel_all">لغو همه</string>
+
+    <!-- Gallery Screen -->
+    <string name="gallery_title">گالری</string>
+    <string name="gallery_selected_count">%1$d انتخاب‌شده</string>
+    <string name="gallery_loading">در حال بارگذاری عکس‌ها…</string>
+    <string name="gallery_empty">هنوز عکسی وجود ندارد</string>
+    <string name="gallery_photo_content_description">عکس %1$s</string>
+    <string name="gallery_close_content_description">بستن گالری</string>
+    <string name="gallery_cancel_selection_content_description">لغو انتخاب</string>
+    <string name="gallery_delete_selected_content_description">حذف موارد انتخاب‌شده</string>
+    <string name="gallery_share_selected_content_description">اشتراک‌گذاری موارد انتخاب‌شده</string>
+    <string name="gallery_select_all_content_description">انتخاب همه</string>
+    <string name="gallery_decoy_indicator">عکس فریب است</string>
+    <string name="gallery_video_indicator">ویدیو</string>
+
+    <!-- Camera Screen -->
+    <string name="camera_more_options_content_description">گزینه‌های بیشتر</string>
+    <string name="camera_settings_button">تنظیمات</string>
+    <string name="camera_toggle_content_description">تغییر دوربین</string>
+    <string name="camera_close_controls_content_description">بستن کنترل‌ها</string>
+    <string name="camera_flash_text">فلاش</string>
+	<string name="camera_face_tracking">فوکوس خودکار</string>
+    <string name="camera_capture_content_description">گرفتن عکس</string>
+    <string name="camera_gallery_content_description">گالری</string>
+    <string name="camera_captured_image_content_description">تصویر گرفته‌شده</string>
+    <string name="camera_settings_content_description">تنظیمات</string>
+    <string name="camera_permissions_required">مجوزهای دوربین لازم است.</string>
+    <string name="camera_open_settings">باز کردن تنظیمات</string>
+    <string name="camera_shutter_button_desc">گرفتن عکس</string>
+    <string name="camera_mode_photo">عکس</string>
+    <string name="camera_mode_video">ویدیو</string>
+    <string name="camera_mode_toggle_description">تغییر حالت گرفتن</string>
+    <string name="camera_start_recording_description">شروع ضبط</string>
+    <string name="camera_stop_recording_description">توقف ضبط</string>
+    <string name="camera_recording_indicator">در حال ضبط</string>
+    <string name="camera_video_permissions_required">برای ضبط ویدیو، مجوز ضبط صدا لازم است.</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">تنظیمات</string>
+    <string name="settings_back_description">بازگشت</string>
+    <string name="settings_sharing_section">اشتراک‌گذاری</string>
+    <string name="settings_sanitize_filename">پاک‌سازی نام فایل</string>
+    <string name="settings_sanitize_filename_description">اطلاعات شناسایی را هنگام اشتراک‌گذاری عکس‌ها از نام فایل حذف می‌کند
+    </string>
+    <string name="settings_sanitize_metadata">پاک‌سازی فرادادهٔ عکس</string>
+    <string name="settings_sanitize_metadata_description">فراداده (موقعیت مکانی، اطلاعات دستگاه و غیره) را هنگام اشتراک‌گذاری عکس‌ها حذف می‌کند
+    </string>
+
+    <!-- Location Settings -->
+    <string name="settings_location_section">موقعیت مکانی</string>
+    <string name="settings_location_status">وضعیت مجوز موقعیت مکانی</string>
+    <string name="settings_location_status_denied">رد شده</string>
+    <string name="settings_location_status_coarse">تقریبی</string>
+    <string name="settings_location_status_fine">دقیق</string>
+    <string name="settings_location_description">دسترسی فعلی به موقعیت مکانی</string>
+
+    <!-- Security Settings -->
+    <string name="settings_security_section">امنیت</string>
+    <string name="settings_security_status">وضعیت امنیتی</string>
+    <string name="settings_security_status_description">سطح امنیت سخت‌افزاری موجود در دستگاه شما</string>
+    <string name="settings_session_timeout">مهلت نشست</string>
+    <string name="settings_session_timeout_description">مدت زمان پیش از درخواست ورود دوبارهٔ PIN</string>
+    <string name="settings_session_timeout_1_min">۱ دقیقه</string>
+    <string name="settings_session_timeout_5_min">۵ دقیقه</string>
+    <string name="settings_session_timeout_10_min">۱۰ دقیقه</string>
+    <string name="settings_media_security">امنیت رسانه</string>
+    <string name="settings_media_security_description">قدرت امنیتی بر اساس نوع رسانه</string>
+    <string name="media_security_dialog_title">امنیت رسانه</string>
+    <string name="media_security_photos_title">عکس‌ها</string>
+    <string name="media_security_photos_rating">۱۰/۱۰</string>
+    <string name="media_security_photos_description">عکس‌هایی که با SnapSafe گرفته و ذخیره می‌شوند، تا حد ممکن از نظر فنی امن هستند. آن‌ها هرگز حتی برای لحظه‌ای به‌صورت رمزنگاری‌نشده روی دیسک نوشته نمی‌شوند.
+    </string>
+    <string name="media_security_videos_title">ویدیوها</string>
+    <string name="media_security_videos_rating">۹/۱۰</string>
+    <string name="media_security_videos_description">ویدیوهایی که با SnapSafe گرفته می‌شوند فوق‌العاده امن هستند، اما به دلیل محدودیت ضبط ویدیوی Android، ابتدا هنگام ضبط در پوشهٔ خصوصی و رمزنگاری‌شدهٔ SnapSafe نوشته می‌شوند. بلافاصله پس از پایان ضبط، خودشان رمزنگاری می‌شوند و از آن پس به همان اندازهٔ عکس‌های گرفته‌شده با SnapSafe امن هستند.
+    </string>
+    <string name="media_security_dialog_button">متوجه شدم</string>
+
+    <!-- Security Reset -->
+    <string name="settings_security_reset">بازنشانی امنیتی</string>
+    <string name="settings_security_reset_description">پاک کردن همهٔ داده‌ها و ایجاد یک PIN جدید</string>
+    <string name="security_reset_dialog_title">بازنشانی امنیتی</string>
+    <string name="security_reset_dialog_message">این کار همهٔ داده‌ها را پاک می‌کند و از شما می‌خواهد یک PIN جدید بسازید.\n\nهمهٔ عکس‌ها برای همیشه حذف می‌شوند و قابل بازیابی نیستند.
+    </string>
+    <string name="security_reset_understand">متوجه شدم</string>
+    <string name="security_reset_destroy_button">نابودی همهٔ داده‌ها</string>
+    <string name="security_reset_complete_toast">بازنشانی امنیتی کامل شد.</string>
+
+    <!-- Poison Pill -->
+    <string name="settings_poison_pill">تنظیم قرص سمی</string>
+    <string name="settings_poison_pill_description">این یک ویژگی امنیتی پیشرفته برای مدل‌های تهدید بالا است</string>
+    <string name="settings_remove_poison_pill">حذف قرص سمی</string>
+    <string name="settings_remove_poison_pill_description">حذف ویژگی امنیتی اضطراری</string>
+    <string name="poison_pill_dialog_title">راه‌اندازی قرص سمی</string>
+    <string name="poison_pill_dialog_message">قرص سمی یک PIN دوم ایجاد می‌کند که اگر وارد شود، همهٔ داده‌های شما را پاک می‌کند و PIN اصلی فعلی شما را با PIN قرص سمی جایگزین می‌کند. به نظر می‌رسد که فقط PIN معمولی خود را وارد کرده‌اید و وارد حساب شده‌اید، اما همهٔ عکس‌ها و تنظیمات از بین رفته‌اند.\n\nپس از استفاده از PIN قرص سمی، این همان PIN واقعی شما خواهد بود. توصیه می‌شود پس از پایان شرایطی که شما را مجبور به استفاده از قرص سمی کرد، یک بازنشانی امنیتی روی برنامه انجام دهید.
+    </string>
+    <string name="poison_pill_continue_button">ادامهٔ راه‌اندازی</string>
+    <string name="poison_pill_cancel_button">لغو</string>
+    <string name="poison_pill_creation_title">ایجاد PIN قرص سمی</string>
+    <string name="poison_pill_creation_description">یک PIN متفاوت از PIN فعلی خود بسازید</string>
+    <string name="poison_pill_creation_error">PIN نمی‌تواند با PIN فعلی شما یکسان باشد</string>
+    <string name="poison_pill_setup_complete">راه‌اندازی قرص سمی کامل شد</string>
+    <string name="remove_poison_pill_dialog_title">حذف قرص سمی</string>
+    <string name="remove_poison_pill_dialog_message">آیا مطمئنید که می‌خواهید قرص سمی را حذف کنید؟ این کار PIN اضطراری را پاک می‌کند.
+    </string>
+    <string name="remove_poison_pill_confirm_button">حذف</string>
+    <string name="remove_poison_pill_complete">قرص سمی حذف شد</string>
+
+    <!-- Decoy Photo Explanation Dialog -->
+    <string name="decoy_explanation_dialog_title">سیستم عکس‌های فریب</string>
+    <string name="decoy_explanation_dialog_message">در شرایطی که شما را مجبور به دادن PIN کنند و به‌جایش PIN قرص سمی را بدهید، ممکن است مشکوک باشد که هیچ عکسی در گالری وجود ندارد.\n\nبرای حل این مشکل، توصیه می‌شود چند عکس از چیزهای بی‌ضرر بگیرید، سپس در گالری به آن عکس‌ها بروید و آن‌ها را به‌عنوان عکس‌های «فریب» علامت‌گذاری کنید.\n\nوقتی قرص سمی فعال شود، همهٔ عکس‌ها به‌جز فریب‌ها حذف می‌شوند و وضعیت کمتر مشکوکی باقی می‌ماند.
+    </string>
+    <string name="decoy_explanation_dialog_ok_button">باشه</string>
+
+    <!-- About Screen -->
+    <string name="settings_about_button">دربارهٔ SnapSafe</string>
+    <string name="about_title">دربارهٔ SnapSafe</string>
+	<string name="about_button_description">دربارهٔ SnapSafe و سایر برنامه‌های FOSS ما بدانید</string>
+    <string name="about_description">SnapSafe یک برنامهٔ دوربین با تمرکز بر حریم خصوصی است که برای محافظت از عکس‌های حساس شما با حفاظت‌های فنی، قانونی و اجتماعی قوی طراحی شده است.
+    </string>
+    <string name="about_version">نسخه</string>
+    <string name="about_back_description">بازگشت</string>
+    <string name="about_open_source">متن‌باز</string>
+    <string name="about_open_source_description">SnapSafe یک پروژهٔ متن‌باز است. کد منبع را در GitHub ببینید:
+    </string>
+    <string translatable="false" name="about_promo_url">https://snapsafe.org</string>
+    <string translatable="false" name="about_repository_url">https://github.com/SecureCamera/SecureCameraAndroid
+    </string>
+    <string name="about_privacy_policy">سیاست حریم خصوصی</string>
+    <string name="about_privacy_policy_description">SnapSafe همهٔ داده‌ها را به‌صورت محلی روی دستگاه شما ذخیره می‌کند. هیچ داده‌ای به سرورهای خارجی ارسال نمی‌شود.
+    </string>
+    <string translatable="false" name="about_privacy_policy_url">
+        https://github.com/SecureCamera/SecureCameraAndroid/blob/main/PRIVACY.md
+    </string>
+    <string name="about_studio">Dark Rock Studios</string>
+    <string name="about_studio_description">SnapSafe توسط Dark Rock Studios ساخته شده است، در کنار مجموعه‌ای از سایر برنامه‌های متن‌باز دیگر که به حریم خصوصی احترام می‌گذارند.
+    </string>
+    <string name="about_studio_button">بیشتر از Dark Rock Studios</string>
+    <string name="about_report_bugs">گزارش باگ</string>
+    <string name="about_report_bugs_description">باگی پیدا کردید؟ آن را در GitHub گزارش دهید:</string>
+    <string translatable="false" name="about_report_bugs_url">
+        https://github.com/SecureCamera/SecureCameraAndroid/issues
+    </string>
+    <string name="about_community">به جامعهٔ ما بپیوندید</string>
+    <string name="about_community_description">با جامعهٔ ما در تعامل باشید و نرم‌افزارهای آزاد و متن‌باز بیشتری کشف کنید!
+    </string>
+    <string translatable="false" name="about_discord">Discord</string>
+    <string translatable="false" name="about_discord_url">https://discord.gg/ju2RQa5x8W</string>
+
+    <!-- Display variants of URLs -->
+    <string translatable="false" name="about_promo_url_display">snapsafe.org</string>
+    <string translatable="false" name="about_repository_url_display">GitHub</string>
+    <string translatable="false" name="about_privacy_policy_url_display">Read our privacy policy</string>
+    <string translatable="false" name="about_report_bugs_url_display">Submit Issue</string>
+    <string translatable="false" name="about_discord_url_display">Join Discord</string>
+
+    <!-- Location Dialog -->
+    <string name="location_dialog_title_denied">درخواست مجوز موقعیت مکانی</string>
+    <string name="location_dialog_title_coarse">درخواست موقعیت مکانی دقیق</string>
+    <string name="location_dialog_title_fine">حذف مجوز موقعیت مکانی</string>
+    <string name="location_dialog_message_denied">به برنامه اجازه دهید به موقعیت مکانی شما دسترسی داشته باشد؟</string>
+    <string name="location_dialog_message_coarse">به برنامه اجازه دهید به موقعیت مکانی دقیق شما دسترسی داشته باشد؟</string>
+    <string name="location_dialog_message_fine">مجوز موقعیت مکانی برای این برنامه حذف شود؟ باید به تنظیمات سیستم بروید.
+    </string>
+    <string name="location_dialog_change_settings">تغییر در تنظیمات</string>
+
+    <!-- Introduction Screen -->
+    <string name="intro_title">به SnapSafe خوش آمدید!</string>
+    <string name="intro_next">بعدی</string>
+    <string name="intro_skip">رد کردن</string>
+    <string name="intro_finish">پایان</string>
+
+    <!-- Introduction Slides -->
+    <string name="intro_slide_icon">آیکون اسلاید</string>
+
+    <string name="intro_slide0_title" translatable="false">SnapSafe</string>
+    <string name="intro_slide0_description">به SnapSafe خوش آمدید! یک برنامهٔ رایگان و متن‌باز که برای محافظت از حریم خصوصی شما طراحی شده است.\n\nدر کنار رمزنگاری قوی، همهٔ اقدامات برای محافظت از عکس‌های شما در برابر چشم‌های کنجکاو انجام می‌شود، حتی اگر گوشی شما ضبط و بازرسی شود.
+    </string>
+
+    <string name="intro_slide1_title">تمرکز بر حریم خصوصی</string>
+    <string name="intro_slide1_description">برای گرفتن و مشاهدهٔ عکس‌ها به PIN شما نیاز است، که آن‌ها را از دسترسی غیرمجاز ایمن نگه می‌دارد، حتی اگر بقیهٔ دستگاه شما قفل نباشد.\n\nپس از چند دقیقه باید PIN خود را دوباره وارد کنید تا تأیید شود همچنان شما هستید.
+    </string>
+
+    <string name="intro_slide2_title">ذخیره‌سازی امن</string>
+    <string name="intro_slide2_description">عکس‌های شما در فضای ذخیره‌سازی خصوصی برنامه و رمزنگاری‌شده نگهداری می‌شوند. کلید رمزنگاری از PIN شما مشتق می‌شود و هرگز روی دیسک ذخیره نمی‌شود.\n\nهیچ داده‌ای، از جمله عکس‌ها، هرگز بارگذاری یا در جایی پشتیبان‌گیری نمی‌شود.
+    </string>
+
+    <string name="intro_slide3_title">هنوز قابل اشتراک‌گذاری</string>
+    <string name="intro_slide3_description">بیشتر مواقع هنوز باید بتوانیم عکس‌های حساس خود را بیرون بیاوریم و با برنامه یا شخص دیگری به اشتراک بگذاریم. SnapSafe هنوز به شما اجازه می‌دهد این کار را به‌صورت ایمن انجام دهید.\n\nپس از خروج عکس از SnapSafe، حریم خصوصی آن به عهدهٔ خودتان است.
+    </string>
+
+    <string name="intro_slide4_title">فراداده</string>
+    <string name="intro_slide4_description">بر اساس مدل تهدید خود انتخاب می‌کنید که با فرادادهٔ عکس‌تان چه کنید.\n\nدر داخل برنامه، عکس‌های شما با برخی فراداده‌های پایه ذخیره می‌شوند. بر اساس تنظیمات شما، می‌توانیم این داده‌ها را هنگام اشتراک‌گذاری عکس بیرون از برنامه به‌صورت خودکار حذف کنیم.
+    </string>
+
+    <string name="intro_slide5_title">داده‌های موقعیت مکانی</string>
+    <string name="intro_slide5_description">اگر مجوز موقعیت مکانی را بدهید، موقعیت مکانی را در عکس‌های شما ذخیره می‌کنیم، اگر ندهید، ذخیره نمی‌کنیم. به همین سادگی. این فراداده هنگام اشتراک‌گذاری عکس‌ها بیرون از برنامه بر اساس تنظیمات شما همچنان حذف می‌شود.\n\nاگر فقط موقعیت مکانی «تقریبی» را بدهید، یک موقعیت مکانی مخدوش‌شده با هر عکس ذخیره می‌کنیم.
+    </string>
+
+    <!-- PIN Creation -->
+    <string name="pin_creation_title">PIN خود را بسازید</string>
+    <string name="pin_creation_description">برای ایمن کردن عکس‌هایتان، یک PIN حداقل ۴ رقمی بسازید</string>
+    <string name="pin_creation_warning">از همان PIN دستگاه خود استفاده نکنید.\n\nاگر این PIN را فراموش کنید، هیچ راهی برای بازیابی آن وجود ندارد و همهٔ عکس‌های شما از دست می‌روند.
+    </string>
+    <string name="pin_creation_hint">PIN را وارد کنید</string>
+    <string name="pin_creation_confirm_hint">تأیید PIN</string>
+    <string name="pin_creation_error">PINها یکسان نیستند. لطفاً دوباره تلاش کنید.</string>
+    <string name="pin_creation_error_weak_pin">PIN خیلی ضعیف است، لطفاً PIN دیگری انتخاب کنید.</string>
+    <string name="pin_creation_success">PIN با موفقیت ایجاد شد!</string>
+    <string name="pin_creation_button">ایجاد PIN</string>
+    <string name="pin_creating_vault">در حال ایجاد گاوصندوق عکس…</string>
+    <string name="pin_show_description">نمایش PIN</string>
+    <string name="pin_hide_description">مخفی کردن PIN</string>
+
+    <!-- Alpha-numeric PIN -->
+    <string name="pin_creation_alphanumeric_label">فعال کردن PIN حرفی-عددی</string>
+    <string name="pin_creation_alphanumeric_help_description">دربارهٔ PINهای حرفی-عددی بدانید</string>
+    <string name="pin_creation_short_warning">PINهای کوتاه امنیت کمتری دارند. استفاده از ۶ کاراکتر یا بیشتر را در نظر بگیرید.</string>
+    <string name="pin_alphanumeric_help_title">PINهای حرفی-عددی</string>
+    <string name="pin_alphanumeric_help_message">PINهای حرفی-عددی امکان استفاده از حروف (a-z، A-Z) را علاوه بر ارقام (0-9) فراهم می‌کنند.\n\nاین کار امنیت را به‌طور چشمگیری افزایش می‌دهد:\n\n- یک PIN عددی ۴ رقمی ۱۰٬۰۰۰ ترکیب ممکن دارد\n- یک PIN حرفی-عددی ۴ کاراکتری بیش از ۱۴ میلیون ترکیب دارد\n\nاستفادهٔ همزمان حروف و اعداد، حدس زدن یا شکستن PIN شما را بسیار دشوارتر می‌کند.</string>
+
+    <string name="pin_create_notification_rationale_title">اجازهٔ اعلان‌ها</string>
+    <string name="pin_create_notification_rationale_text">SnapSafe از اعلان‌ها فقط برای اینکه شما را در جریان کارهایی که ممکن است در پس‌زمینه انجام دهد قرار دهد، یا برای اطلاع‌رسانی وضعیت امنیتی فعلی، استفاده می‌کند. به‌شدت توصیه می‌شود که به اعلان‌ها اجازه دهید، اما الزامی نیست.
+    </string>
+
+    <!-- Security Introduction -->
+    <string name="security_intro_icon">انتخاب امنیت</string>
+    <string name="security_intro_supported_security_label">امنیت شما:</string>
+    <string name="security_intro_security_level_strong">قوی</string>
+    <string name="security_intro_security_level_strong_explainer">کلیدهای رمزنگاری شما در یک Secure Element روی این دستگاه ذخیره می‌شوند. این بالاترین سطح حفاظت ممکن است. در برابر همهٔ انواع حمله مقاوم است، حتی از سوی مصمم‌ترین و مجهزترین مهاجمان.
+    </string>
+    <string name="security_intro_string_biometric_label">نیاز به بیومتریک؟</string>
+    <string name="security_intro_string_biometric_explainer">از آنجا که دستگاه شما یک Secure Element (SE) دارد، می‌توانیم سطح حفاظت بیشتری ارائه دهیم.
+        \n\n
+        علاوه بر PIN، SE می‌تواند از شما بخواهد که اثر انگشت خود را نیز وارد کنید تا به کلید رمزنگاری اجازه دسترسی بدهد.
+        \n\n
+        این معمولاً برای بیشتر کاربران لازم نیست، اما اگر مدل تهدید شما آن را می‌طلبد، یک لایهٔ امنیتی اختیاری است.
+    </string>
+    <string name="security_intro_string_ephemeral_label">کلید رمزنگاری زودگذر</string>
+    <string name="security_intro_string_ephemeral_explainer">به‌عنوان یک لایهٔ امنیتی اختیاری، می‌توانیم یک کلید زودگذر به شما ارائه دهیم.
+        \n\n
+        با این گزینه، کلید رمزنگاری داده‌های شما هرگز روی دیسک ذخیره نمی‌شود، حتی در شکل به‌شدت رمزنگاری‌شده‌ای که معمولاً استفاده می‌کنیم. به‌جای آن، هر بار که با برنامه احراز هویت می‌کنید، کاملاً در حافظه مشتق می‌شود.
+        \n\n
+        هزینهٔ این کار این است که هر بار احراز هویت با برنامه بسیار کندتر خواهد بود.
+        \n\n
+        این معمولاً برای بیشتر کاربران لازم نیست، اما اگر مدل تهدید شما آن را می‌طلبد، یک لایهٔ امنیتی اختیاری است.
+    </string>
+    <string name="security_intro_string_biometric_checkbox">نیاز به بیومتریک + PIN</string>
+    <string name="security_intro_advanced_section">پیشرفته</string>
+    <string name="security_intro_expand">باز کردن گزینه‌های پیشرفته</string>
+    <string name="security_intro_collapse">جمع کردن گزینه‌های پیشرفته</string>
+
+    <string name="security_intro_security_level_normal">معمولی</string>
+    <string name="security_intro_security_level_normal_explainer">کلیدهای رمزنگاری شما در Trusted Execution Environment تراشهٔ دستگاه شما ذخیره می‌شوند. این سطح معقولی از امنیت برای همه به‌جز مدل‌های تهدید بسیار پرخطر است.
+    </string>
+
+    <string name="security_intro_security_level_weak">ضعیف</string>
+    <string name="security_intro_security_level_weak_explainer">دستگاه شما فاقد هرگونه ذخیره‌سازی کلید با پشتیبانی سخت‌افزاری است. اگرچه هنوز می‌توانیم سطح معقولی از امنیت را برای شما فراهم کنیم، اما در برابر حملات آفلاین آسیب‌پذیر خواهید بود. این جایی است که
+        داده‌های شما تخلیه می‌شود و کلید شما با حملهٔ بروت‌فورس شکسته می‌شود.
+        \n\n
+        اگر معتقدید مدل تهدید پرخطری دارید، باید به‌فکر ارتقا به یک دستگاه جدیدتر باشید.
+    </string>
+
+    <!-- PIN Verification -->
+    <string name="pin_verification_icon">آیکون ایجاد PIN</string>
+    <string name="pin_verification_title">PIN خود را وارد کنید</string>
+    <string name="pin_verification_label">PIN</string>
+    <string name="pin_verification_empty_error">PIN نمی‌تواند خالی باشد</string>
+    <string name="pin_verification_invalid_error">PIN نامعتبر است. لطفاً دوباره تلاش کنید.</string>
+    <string name="pin_verification_button">تأیید</string>
+
+    <!-- Additional PIN Verification Strings -->
+    <string name="pin_verification_all_data_deleted">همهٔ داده‌ها حذف شد</string>
+    <string name="pin_verification_remaining_attempts">تلاش‌ها: %1$d/%2$d</string>
+    <string name="pin_verification_verify_with_countdown">تأیید (%1$d)</string>
+    <string name="pin_verification_verify_or_wipe">تأیید یا پاک کردن همهٔ داده‌ها</string>
+    <string name="pin_verification_wipe_warning">%1$d تلاش ناموفق منجر به پاک کردن کامل داده‌ها می‌شود.\nهمهٔ عکس‌ها از دست خواهند رفت!
+    </string>
+
+    <!-- Migration Dialog -->
+    <string name="migration_dialog_title">ارتقای امنیت</string>
+    <string name="migration_dialog_progress">در حال مهاجرت %1$d از %2$d فایل…</string>
+    <string name="migration_dialog_warning">لطفاً صبر کنید. برنامه را نبندید.</string>
+
+</resources>
